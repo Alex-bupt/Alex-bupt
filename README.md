@@ -15,9 +15,10 @@
 - 2026.8 ICDM‘26 x1<br>
 - 2026.9 NIPS‘26 x3<br>
 
-More information about me: https://acdc-lab.github.io/Alex-bupt
+
 
 <!--
+More information about me: https://acdc-lab.github.io/Alex-bupt
 **Alex-bupt/Alex-bupt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
